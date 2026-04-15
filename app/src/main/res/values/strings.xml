@@ -1,3 +1,75 @@
 <resources>
-    <string name="app_name">lab_4_mobile</string>
+    <string name="app_name">My Paris City</string>
+    <string name="menu_open">Open menu</string>
+    <string name="drawer_sections">Paris Sections</string>
+
+    <string name="bottom_home">Home</string>
+    <string name="bottom_categories">Categories</string>
+
+    <string name="home_title">What to do in Paris</string>
+    <string name="home_subtitle">Paris guide: choose a category and open detailed recommendations.</string>
+
+    <string name="about_title">About App</string>
+    <string name="about_body">This is a Paris city guide app with recommendations for cafes, restaurants, parks and family places.</string>
+    <string name="about_credits">Photo credits: real photos for Paris places loaded from Wikipedia and saved in local drawable resources.</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_dark_theme">Enable dark theme</string>
+    <string name="settings_family_mode">Family mode priority</string>
+
+    <string name="no_places">No places found for this category.</string>
+    <string name="place_not_found">Place not found.</string>
+
+    <string name="category_coffee">Paris Coffee Shops</string>
+    <string name="category_coffee_desc">Iconic cafes and coffee houses in Paris.</string>
+    <string name="category_restaurants">Paris Restaurants</string>
+    <string name="category_restaurants_desc">Famous restaurants for classic and modern French cuisine.</string>
+    <string name="category_parks">Paris Parks</string>
+    <string name="category_parks_desc">Gardens and large parks for walking in Paris.</string>
+    <string name="category_kids">Paris with Kids</string>
+    <string name="category_kids_desc">Family-friendly museums, zoo and attractions in Paris.</string>
+
+    <string name="place_cafe_flore">Cafe de Flore</string>
+    <string name="place_cafe_flore_desc">Historic Saint-Germain cafe and one of the symbols of Paris coffee culture.</string>
+    <string name="place_deux_magots">Les Deux Magots</string>
+    <string name="place_deux_magots_desc">Legendary literary cafe in Paris, popular since the 19th century.</string>
+    <string name="place_cafe_paix">Cafe de la Paix</string>
+    <string name="place_cafe_paix_desc">Classic Parisian cafe near Opera Garnier with elegant interiors.</string>
+    <string name="place_le_procope">Le Procope</string>
+    <string name="place_le_procope_desc">One of the oldest cafes in Paris, known for its historic atmosphere.</string>
+    <string name="place_angelina">Angelina (Paris)</string>
+    <string name="place_angelina_desc">Famous tea room and cafe in Paris known for hot chocolate and pastries.</string>
+
+    <string name="place_l_ambroisie">L\'Ambroisie</string>
+    <string name="place_l_ambroisie_desc">Three-Michelin-star restaurant on Place des Vosges in Paris.</string>
+    <string name="place_le_jules_verne">Le Jules Verne</string>
+    <string name="place_le_jules_verne_desc">Fine dining restaurant located in the Eiffel Tower.</string>
+    <string name="place_tour_dargent">Tour d\'Argent</string>
+    <string name="place_tour_dargent_desc">Historic French restaurant with Seine and Notre-Dame views.</string>
+    <string name="place_maxims">Maxim\'s</string>
+    <string name="place_maxims_desc">Iconic Paris restaurant with Art Nouveau heritage.</string>
+    <string name="place_fouquets">Fouquet\'s</string>
+    <string name="place_fouquets_desc">Classic brasserie on the Champs-Elysees in Paris.</string>
+
+    <string name="place_jardin_luxembourg">Luxembourg Garden</string>
+    <string name="place_jardin_luxembourg_desc">One of the most beautiful and popular public gardens in Paris.</string>
+    <string name="place_jardin_tuileries">Tuileries Garden</string>
+    <string name="place_jardin_tuileries_desc">Historic garden between the Louvre and Place de la Concorde.</string>
+    <string name="place_buttes_chaumont">Parc des Buttes-Chaumont</string>
+    <string name="place_buttes_chaumont_desc">Scenic hilly park with bridges, cliffs and city panoramas.</string>
+    <string name="place_parc_monceau">Parc Monceau</string>
+    <string name="place_parc_monceau_desc">Elegant city park with sculptures and tree-lined paths.</string>
+    <string name="place_bois_vincennes">Bois de Vincennes</string>
+    <string name="place_bois_vincennes_desc">Large green zone in eastern Paris with lakes and trails.</string>
+
+    <string name="place_jardin_acclimatation">Jardin d\'Acclimatation</string>
+    <string name="place_jardin_acclimatation_desc">Family amusement park with rides and activities for children.</string>
+    <string name="place_cite_sciences">Cite des Sciences et de l\'Industrie</string>
+    <string name="place_cite_sciences_desc">Large interactive science museum in Paris for children and teens.</string>
+    <string name="place_paris_zoo">Parc Zoologique de Paris</string>
+    <string name="place_paris_zoo_desc">Paris zoo with themed biozones and educational programs.</string>
+    <string name="place_aquarium_paris">Aquarium de Paris</string>
+    <string name="place_aquarium_paris_desc">Aquarium near Trocadero with marine life and family activities.</string>
+    <string name="place_museum_natural_history">Museum national d\'histoire naturelle</string>
+    <string name="place_museum_natural_history_desc">Natural history museum complex with family-friendly exhibitions.</string>
 </resources>
